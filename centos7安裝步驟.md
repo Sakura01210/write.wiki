@@ -166,51 +166,59 @@ STEP 21
 
 接著會出現 License information，接著輸入 2（I accept the license agreement），然後按下 Enter 鍵。
 
-install-centos-7-25
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-25.png)
+
 CentOS 訊息
 
 STEP 22
 
 接著輸入 c，然後按下 Enter 鍵。
 
-install-centos-7-26
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-26.png)
+
 CentOS 訊息
 
 STEP 23
 
 再輸入一次 c，然後按下 Enter 鍵，這樣就會繼續開機的程序了。
 
-install-centos-7-27
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-27.png)
+
 CentOS 訊息
 
 STEP 24
 開機完成後，進入登入畫面，輸入剛剛設定的帳號與密碼登入系統。
 
-install-centos-7-28
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-28.png)
+
 CentOS 登入畫面
 
 STEP 25
 
 登入之後，就可以看到 CentOS 7 的桌面環境。
 
-install-centos-7-34
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-34.png)
+
 CentOS 7 桌面環境
 
 如果試選則中文語系的話，預設就有酷音輸入法可以用。
 
-install-centos-7-35
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-35.png)
+
 CentOS 7 中文輸入
 
 這是桌面的切換介面。
 
-install-centos-7-37
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-37.png)
+
 CentOS 7 桌面環境
 
 STEP 26
 
 剛裝好的 Linux 系統記得要先更新一下，確保所有的系統套件保持最新的狀態。
 
-install-centos-7-38
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-38.png)
+
 更新 CentOS Linux 系統套件
 
 以上就是 CentOS 7 Linux 系統的安裝過程。
