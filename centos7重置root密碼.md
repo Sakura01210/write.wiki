@@ -45,3 +45,17 @@ exec /sbin/init
 exec /sbin/reboot
  
 ```
+方法二：還是進入幫助介面
+
+![](https://img-blog.csdnimg.cn/202101082105494.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3l1bGVpdTk=,size_16,color_FFFFFF,t_70)
+
+在initrd 前輸入rd.break
+ctrl+x
+mount |grep sysroot //檢視sysroot許可權
+mount -o remount,rw /sysroot/ //修改ro許可權為rw
+mount |grep sysroot //再次檢視
+chroot /sysroot //修改許可權
+echo redhat |passwd --stdin root（直接打passwd也可以）
+touch /.autorelabel 過載修改
+exit
+reboot
