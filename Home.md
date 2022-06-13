@@ -18,13 +18,13 @@
 ，這個是腳本的傳送方式 
 * 以下為成功的結果
 
-<img src="picture/mail.png">
+![](https://github.com/FUYUHSUAN/note/raw/master/109-2Linux/picture/mail.png)
 
 ### 當發生hostonly錯誤時，找不到網路卡，解決方法
 * 在virtualbox --> 檔案 -- >主機網路管理員
 
-<img src="picture/主機網路.png">
+![](https://github.com/FUYUHSUAN/note/raw/master/109-2Linux/picture/%E4%B8%BB%E6%A9%9F%E7%B6%B2%E8%B7%AF.png)
 
 * 按下建立，它就會自動幫我們建立，然後按下DHCP伺服器，接者，就可以順利打開了，假設，還是開不了，建議再從新關機，再開機
 
-<img src="picture/hostonlycontent.png">
+![](https://github.com/FUYUHSUAN/note/raw/master/109-2Linux/picture/hostonlycontent.png)
