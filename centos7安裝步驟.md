@@ -28,119 +28,136 @@ STEP 4
 
 接著調整各種設定，使用滑鼠點選即可進入調整。
 
-install-centos-7-05
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-05.png)
+
 安裝摘要
 
 STEP 5
 
 這是日期與時間的設定。
 
-install-centos-7-06
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-06.png)
+
 日期與時間
 
 STEP 6
 
 這是鍵盤配置的設定，右方可以進行測試。
 
-install-centos-7-07
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-07.png)
+
 鍵盤配置
 
 STEP 7
 
 這是安全性的相關設定。
 
-install-centos-7-08
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-08.png)
+
 安全性的相關設定
 
 STEP 8
 
 這是安裝來源的設定。
 
-install-centos-7-09
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-09.png)
+
 安裝來源
 
 STEP 9
 
 這是軟體選擇的設定，左邊的選單可以選擇安裝類型，右方則是細部的選項。
 
-install-centos-7-11
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-11.png)
+
 軟體選擇
 
 STEP 10
 
 這是安裝目的地的設定，設定要安裝的硬碟。
 
-install-centos-7-12
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-12.png)
+
 安裝目的地
 
 STEP 11
 
 這是 Kdump 的設定。
 
-install-centos-7-13
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-13.png)
+
 Kdump 設定
 
 STEP 12
 
 這是網路與主機名稱的設定。
 
-install-centos-7-15
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-15.png)
+
 網路與主機名稱
 
 STEP 13
 
 所有的設定都調整好之後，就可以點選「開始安裝」。
 
-install-centos-7-16
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-16.png)
+
 安裝摘要
 
 STEP 14
 
 進行安裝的同時，要設定 root 密碼，並建立帳戶。
 
-install-centos-7-17
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-17.png)
+
 用戶設定
 
 STEP 15
 
 這是設定 root 密碼的畫面。
 
-install-centos-7-18
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-18.png)
+
 設定 root 密碼
 
 STEP 16
 
 這是建立使用者的畫面。
 
-install-centos-7-19
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-19.png)
+
 建立使用者
 
 STEP 17
 
 root 密碼與使用者帳號都建立好之後，就等待至安裝過程結束。
 
-install-centos-7-20
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-20.png)
+
 用戶設定
 
 STEP 18
 
 安裝完成後，點選「重新開機」。
 
-install-centos-7-21
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-21.png)
+
 安裝完成
 
 STEP 19
 
 進入開機選單，選擇第一個 CentOS Linux 選項。
 
-install-centos-7-22
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-22.png)
+
 CentOS 開機選單
 
 STEP 20
 
 CentOS 安裝完成第一次開機的時候，會出現 License information (License not accepted) 這樣的訊息：
 
-install-centos-7-23
+![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-23.png)
+
 CentOS 訊息
 
 首先請輸入 1，按下 Enter 鍵。
