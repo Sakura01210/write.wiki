@@ -8,7 +8,9 @@ STEP 1
 
 STEP 2
 使用安裝光碟開機，選擇第一個「Install CentOS 7」，如果想要先檢查光碟有無損壞，可以選擇第二個「Test this media & install CentOS 7」。
+
 ![](https://blog.gtwang.org/wp-content/uploads/2016/02/install-centos-7-01.png)
+
 CentOS 7 安裝光碟開機畫面
 
 STEP 3
